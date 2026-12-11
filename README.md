@@ -15,4 +15,5 @@ running against a demo e-commerce site (practice.sdetunicorns.com).
 ## Next steps
 - Page locators and selectors
 - Testing my own WordPress/WooCommerce site
-- AI-assisted test generation# playwright-learning-journey
+- AI-assisted test generation
+
